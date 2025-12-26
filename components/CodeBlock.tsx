@@ -13,19 +13,21 @@ const CodeBlock: React.FC = () => {
       </div>
       <div className="p-5 overflow-x-auto text-[13px] md:text-sm">
         <pre>
-<code><span className="text-blue-400">name:</span> <span className="text-emerald-400">"Stock Analysis Test"</span>
-<span className="text-blue-400">input:</span>
-  <span className="text-cyan-400">query:</span> <span className="text-emerald-400">"Analyze Apple stock performance"</span>
-
-<span className="text-blue-400">expected:</span>
-  <span className="text-cyan-400">tools:</span> <span className="text-amber-300">[</span><span className="text-emerald-400">fetch_stock_data</span><span className="text-slate-500">,</span> <span className="text-emerald-400">analyze_metrics</span><span className="text-amber-300">]</span>
-  <span className="text-cyan-400">output:</span>
-    <span className="text-cyan-400">contains:</span> <span className="text-amber-300">[</span><span className="text-emerald-400">"revenue"</span><span className="text-slate-500">,</span> <span className="text-emerald-400">"earnings"</span><span className="text-amber-300">]</span>
-
-<span className="text-blue-400">thresholds:</span>
-  <span className="text-cyan-400">min_score:</span> <span className="text-orange-400">80</span>
-  <span className="text-cyan-400">max_cost:</span> <span className="text-orange-400">0.50</span>
-  <span className="text-cyan-400">max_latency:</span> <span className="text-orange-400">5000</span></code>
+          <code>
+            <span className="text-blue-400">name:</span> <span className="text-emerald-400">"Stock Analysis Test"</span>{'\n'}
+            <span className="text-blue-400">input:</span>{'\n'}
+            {'  '}<span className="text-cyan-400">query:</span> <span className="text-emerald-400">"Analyze Apple stock performance"</span>{'\n'}
+            {'\n'}
+            <span className="text-blue-400">expected:</span>{'\n'}
+            {'  '}<span className="text-cyan-400">tools:</span> <span className="text-amber-300">[</span><span className="text-emerald-400">fetch_stock_data</span><span className="text-slate-500">,</span> <span className="text-emerald-400">analyze_metrics</span><span className="text-amber-300">]</span>{'\n'}
+            {'  '}<span className="text-cyan-400">output:</span>{'\n'}
+            {'    '}<span className="text-cyan-400">contains:</span> <span className="text-amber-300">[</span><span className="text-emerald-400">"revenue"</span><span className="text-slate-500">,</span> <span className="text-emerald-400">"earnings"</span><span className="text-amber-300">]</span>{'\n'}
+            {'\n'}
+            <span className="text-blue-400">thresholds:</span>{'\n'}
+            {'  '}<span className="text-cyan-400">min_score:</span> <span className="text-orange-400">80</span>{'\n'}
+            {'  '}<span className="text-cyan-400">max_cost:</span> <span className="text-orange-400">0.50</span>{'\n'}
+            {'  '}<span className="text-cyan-400">max_latency:</span> <span className="text-orange-400">5000</span>
+          </code>
         </pre>
       </div>
     </div>
